@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.qrg.verification.v1",
+ "command": "python3 -I verify_qrg_offline.py <clean-copy>",
+ "output": "77/77 checks passed",
+ "exit_code": 0
+}
